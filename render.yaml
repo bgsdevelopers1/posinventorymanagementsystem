@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: pos-inventory-pims
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    autoDeploy: true
+    envVars:
+      - key: CF_ACCOUNT_ID
+        value: 87a5e5b3e1dc0447e941d4a538572219
+      - key: CF_D1_DATABASE_ID
+        value: a0135a91-6409-49b6-9cec-a03a1d5f34fa
+      - key: CF_API_TOKEN
+        sync: false

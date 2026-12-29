@@ -1,0 +1,12 @@
+.git
+.env
+.env.*
+!.env.example
+render.yaml
+Dockerfile
+.dockerignore
+README.md
+wrangler.toml
+POS-Inventory-PHP/Readme.txt
+POS-Inventory-PHP/POS Inventory PHP/READ ME FIRST !!!!.txt
+POS-Inventory-PHP/POS Inventory PHP/terms-and-condition.pdf

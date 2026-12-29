@@ -1,0 +1,7 @@
+name = "pos-inventory-pims"
+compatibility_date = "2026-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "pims"
+database_id = "a0135a91-6409-49b6-9cec-a03a1d5f34fa"
